@@ -1,0 +1,36 @@
+<core:FragmentDefinition 
+    xmlns:core="sap.ui.core" 
+    xmlns="sap.m" 
+    xmlns:viz="sap.viz.ui5.controls" 
+    xmlns:vizFeeds="sap.viz.ui5.controls.common.feeds" 
+    xmlns:vizData="sap.viz.ui5.data">
+    
+    <Dialog title="Status Analyze" contentWidth="500px" contentHeight="400px" stretch="false">
+        <content>
+      <viz:VizFrame id="idVizFrame" uiConfig="{applicationSet:'fiori'}" height="400px" width="100%" vizType="pie">
+    <viz:dataset>
+        <vizData:FlattenedDataset data="{chartModel>/Items}">
+            
+            <vizData:dimensions>
+                <vizData:DimensionDefinition name="Status" value="{StatusName}" />
+            </vizData:dimensions>
+            
+            <vizData:measures>
+                <vizData:MeasureDefinition name="Count" value="{Count}" />
+            </vizData:measures>
+            
+        </vizData:FlattenedDataset>
+    </viz:dataset>
+
+    <viz:feeds>
+        <vizFeeds:FeedItem uid="size" type="Measure" values="Count" />
+        <vizFeeds:FeedItem uid="color" type="Dimension" values="Status" />
+    </viz:feeds>
+</viz:VizFrame>
+        </content>
+        
+        <endButton>
+            <Button text="Close" press=".onCloseDialog" />
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

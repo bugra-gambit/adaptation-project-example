@@ -1,0 +1,5 @@
+<!-- Use stable and unique IDs!-->
+<core:FragmentDefinition xmlns:core='sap.ui.core' xmlns='sap.m'>
+  
+    <Button id="idShareByEmailBtn" text="Send Email" press=".extension.customer.com.gambit.MyController.onSendEmail"></Button>
+</core:FragmentDefinition>

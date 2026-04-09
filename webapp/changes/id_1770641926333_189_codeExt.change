@@ -1,0 +1,23 @@
+{
+  "changeType": "codeExt",
+  "reference": "customer.com.gambit",
+  "namespace": "apps/customer.com.gambit/changes/",
+  "creation": "2026-02-09T12:58:50.285Z",
+  "projectId": "customer.com.gambit",
+  "moduleName": "customer/com/gambit/changes/coding/MyController",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "sapui5Version": "1.144.1"
+  },
+  "originalLanguage": "EN",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "fileName": "id_1770641926333_189_codeExt",
+  "content": {
+    "codeRef": "coding/MyController.js"
+  },
+  "texts": {},
+  "selector": {
+    "controllerName": "sap.suite.ui.generic.template.ListReport.view.ListReport"
+  }
+}

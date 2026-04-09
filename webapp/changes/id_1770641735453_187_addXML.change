@@ -1,0 +1,30 @@
+{
+  "changeType": "addXML",
+  "reference": "customer.com.gambit",
+  "namespace": "apps/customer.com.gambit/changes/",
+  "creation": "2026-02-09T12:55:37.956Z",
+  "projectId": "customer.com.gambit",
+  "packageName": "$TMP",
+  "moduleName": "customer/com/gambit/changes/fragments/Button.fragment.xml",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "sapui5Version": "1.144.1",
+    "command": "addXML"
+  },
+  "originalLanguage": "EN",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "fileName": "id_1770641735453_187_addXML",
+  "content": {
+    "targetAggregation": "content",
+    "index": 0,
+    "fragmentPath": "fragments/Button.fragment.xml"
+  },
+  "texts": {},
+  "selector": {
+    "id": "ui.ssuite.s2p.mm.pur.po.manage.st.s1::sap.suite.ui.generic.template.ListReport.view.ListReport::C_PurchaseOrderTP--listReportFilter",
+    "idIsLocal": false
+  },
+  "dependentSelector": {},
+  "jsOnly": false
+}

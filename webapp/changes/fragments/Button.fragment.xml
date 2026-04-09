@@ -1,0 +1,8 @@
+<!-- Use stable and unique IDs!-->
+<core:FragmentDefinition xmlns:core='sap.ui.core' xmlns='sap.m'>
+    <!-- viewName: sap.suite.ui.generic.template.ListReport.view.ListReport -->
+    <!-- controlType: sap.ui.comp.smartfilterbar.SmartFilterBar -->
+    <!-- targetAggregation: content --> 
+    <!-- add your xml here -->
+    <Button id="idBtn" text="Show Graph" press=".extension.customer.com.gambit.MyController.onOpenGraph"></Button>
+</core:FragmentDefinition>

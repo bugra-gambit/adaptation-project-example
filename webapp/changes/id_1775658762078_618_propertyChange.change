@@ -1,0 +1,29 @@
+{
+  "changeType": "propertyChange",
+  "reference": "customer.com.gambit",
+  "namespace": "apps/customer.com.gambit/changes/",
+  "creation": "2026-04-08T14:32:45.186Z",
+  "projectId": "customer.com.gambit",
+  "packageName": "$TMP",
+  "support": {
+    "generator": "@sap-ux/control-property-editor",
+    "sapui5Version": "1.144.1",
+    "command": "property"
+  },
+  "originalLanguage": "EN",
+  "layer": "CUSTOMER_BASE",
+  "fileType": "change",
+  "fileName": "id_1775658762078_618_propertyChange",
+  "content": {
+    "property": "showClearOnFB",
+    "newValue": true
+  },
+  "texts": {},
+  "selector": {
+    "id": "ui.ssuite.s2p.mm.pur.po.manage.st.s1::sap.suite.ui.generic.template.ListReport.view.ListReport::C_PurchaseOrderTP--listReportFilter",
+    "type": "sap.ui.comp.smartfilterbar.SmartFilterBar",
+    "idIsLocal": false
+  },
+  "dependentSelector": {},
+  "jsOnly": false
+}
